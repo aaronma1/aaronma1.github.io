@@ -9,7 +9,7 @@ I research how AI agents can learn by exploring on their own.
 
 I'm a master's student at the University of Alberta and a research intern at Huawei Canada. I live in Toronto.
 
-[Email](mailto:YOUR_EMAIL) · [Google Scholar](YOUR_SCHOLAR_LINK) · [GitHub](https://github.com/YOUR_GITHUB) · [Twitter / X](YOUR_TWITTER) · [CV (PDF)](/assets/cv.pdf)
+[Email](mailto:ama11@ualberta.ca) · [GitHub](https://github.com/aaronma1) · [CV (PDF)](/assets/cv.pdf)
 
 ---
 
@@ -86,7 +86,7 @@ My main topics are:
 
 ## Code
 
-- **[TD-JEPA in PyTorch](https://github.com/YOUR_GITHUB/YOUR_REPO).** My version of TD-JEPA for research on zero-shot reinforcement learning.
+- **TD-JEPA in PyTorch.** My version of TD-JEPA for research on zero-shot reinforcement learning.
 - **Paper reproducer.** A team of AI agents that tries to recreate the results of machine learning papers. I built it at Huawei.
 
 ---
@@ -110,6 +110,6 @@ My main topics are:
 
 ## Contact me
 
-**Email me at `YOUR_EMAIL`.**
+**Email me at [ama11@ualberta.ca](mailto:ama11@ualberta.ca).**
 
 I am happy to talk about exploration, zero-shot reinforcement learning, or memory for AI agents.
