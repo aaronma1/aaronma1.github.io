@@ -28,7 +28,8 @@ The page is `index.md`. GitHub Pages builds it with Jekyll and the minima theme.
 ## Replace the CV
 
 1. Save the new CV as `assets/cv.pdf`. Keep that exact name.
-2. Commit and push. The "CV (PDF)" link on the page does not need to change.
+2. Copy the same file to `resume.pdf` in the top folder. Old links to `/resume.pdf` still point there.
+3. Commit and push. The "CV (PDF)" link on the page does not need to change.
 
 ## Preview the site locally
 
