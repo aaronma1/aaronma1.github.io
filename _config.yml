@@ -1,0 +1,16 @@
+title: Aaron Ma
+description: I research how AI agents can learn by exploring on their own.
+url: "https://aaronma1.github.io"
+theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+lang: en
+
+# Files that are not part of the website.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
