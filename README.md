@@ -43,4 +43,8 @@ Run this after a build. It checks internal and external links.
 bundle exec htmlproofer ./_site
 ```
 
-If it says it cannot find `libcurl`, add `curl` to the `nix-shell -p` list.
+If it says it cannot find `libcurl`, point it at the Nix curl library:
+
+```sh
+LD_LIBRARY_PATH=$(nix-build -I nixpkgs=channel:nixos-25.05 '<nixpkgs>' -A curl.out --no-out-link)/lib bundle exec htmlproofer ./_site
+```
