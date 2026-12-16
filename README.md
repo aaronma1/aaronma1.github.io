@@ -4,27 +4,6 @@ Source for Aaron Ma's website: <https://aaronma1.github.io>.
 
 The page is `index.md`. GitHub Pages builds it with Jekyll and the minima theme. Styles are in `assets/css/style.scss`.
 
-## Add a news item
-
-1. Open `index.md`.
-2. Find the `## News` section.
-3. Add a new line at the top of the list, newest first:
-
-   ```markdown
-   - **Month Year:** What happened.
-   ```
-
-4. Commit and push. The live site updates in a minute or two.
-
-## Add a paper
-
-1. Open `index.md`.
-2. Find the `## Publications` section.
-3. Copy the template in the comment under `*Coming soon.*`. Paste it above the comment.
-4. Fill in the title, authors, venue, year, and links. Remove any link you do not have.
-5. Delete the `*Coming soon.*` line when you add the first paper.
-6. Commit and push.
-
 ## Replace the CV
 
 1. Save the new CV as `assets/cv.pdf`. Keep that exact name.
